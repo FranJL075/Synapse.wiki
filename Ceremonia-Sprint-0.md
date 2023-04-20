@@ -28,3 +28,7 @@ Se define lo que falta para completar el sprint 0
 Se recuerda realizar ramas personales en el repositorio.
 
 Se programa el próximo meet para miércoles 19 del corriente a las 14 hs.
+
+
+
+## Retrospective meeting
