@@ -54,3 +54,6 @@ Actividad de grupo de whatsapp se recuerda a cada miembro revisar su rama, y cul
 
 
 ## Retrospective meeting
+ El equipo con el objetivo de documenta qué funcionó y qué no durante este primer sprint 0. El siguiente enlace lleva a un tablero que resume los puntos centrales.
+
+[https://ideaboardz.com/for/Sprint%200/4908943](https://ideaboardz.com/for/Sprint%200/4908943)
