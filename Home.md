@@ -1,1 +1,1 @@
-Welcome to the Synapse wiki!
+#  Welcome to the Synapse wiki!
