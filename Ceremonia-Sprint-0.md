@@ -11,9 +11,12 @@ Se realizaron las primeras Issues , y asigna realizar ramas personales por cada 
 
 ## Dailies
 
-Día 15/04/2023 Se realiza el Planning meeting del Sprint 0. 
+Día 15/04/2023 
+
+Se realiza el Planning meeting del Sprint 0. 
 
 Día 16/04/2023
+
 Asisten Francisco Ignacio Junco Lasagno, Emilio Vera,Osorio Duarte Cintia,Giselle Chaumont Mohr,Jonatan Acuña,Aisha Amaya.
 
 Se actualizo documento, se agregan funcionalidades al documento según el nuevo modulo ecommerse dentro de la empresa.
