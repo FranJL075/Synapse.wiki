@@ -39,6 +39,7 @@ Francisco, Jonatan, Aisha, Juan.
 Se acuerda compartir comandos angular , Material sobre UML, Diagrama de clases y casos de uso, para todos manejar la misma terminologia. 
 comandos escritos 
 Se recomendo antes de hacer merge que dos miembros revisaran las ramas por cualquier contratiempo. 
+Se programa nueva reunion para el dia lunes 1 de mayo horario a confirmar.
 
 
 
