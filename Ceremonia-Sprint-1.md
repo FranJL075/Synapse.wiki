@@ -41,6 +41,40 @@ comandos escritos
 Se recomendo antes de hacer merge que dos miembros revisaran las ramas por cualquier contratiempo. 
 Se programa nueva reunion para el dia lunes 1 de mayo horario a confirmar.
 
+-Domingo 30/4/2023
+
+En el grupo de whatsapp del proyecto se intercambio material sobre angular como tambien tutoriales de Youtube sobre Angular, se organizan las tareas entre los chicos que se encargaran de front y los que se encargaran del back.
+
+-Lunes 1/5/2023
+Se realiza un meet pequeño para organizarnos con el sprint 1. Se actualiza la informacion sobre el proyecto en base a lo requerido en la materia.
+Se programa meet con todos los miembros para el 2/5 a las 22 hs  
+
+-Martes 2/5/2023
+
+Se explica las dudas sobre como encarar el proyecto. Y afrontar lo del front.
+
+-Jueves 4/5/2023
+
+En la reunion de meet Giselle nos explico los comandos a utilizar para trabajar desde el visual code, iniciando en el repositorio el develop. Se toma la decision de dejar fuera del proyecto a una integrante por no colaborar ni entrar a ningun meet desde que empezo el proyecto.
+
+-Viernes 5/5/2023 Cierre de Sprint1
+
+Realizamos meet por la noche los que podiamos reunirnos a esa, para culminar algunos puntos y tratar de aclarar dudas sobre angular que fueron surgiendo.
+
+-Sabado 6/5/2023
+
+Una parte del grupo se reunio por meet para seguir viendo los puntos que estabamos trabados con angular. Se propone volver a reunirse el dia domingo a las 15 hs , se sugiere seguir viendo material los cuales se intercambian por el grupo de whatsapp.
+
+-Domingo 7/8/2023
+
+Realizamos un meet algunos miembros del grupo para terminar algunas cosas de angular y seguir despejando dudas. Actualizamos comandos de git para el develop y feature.
 
 
-## Retrospective meeting
+
+## Retrospective meeting 
+
+Cierre de Sprint 1
+
+Documentamos lo que funciono, lo que no se llego y lo que podemos y debemos mejorar como equipo.Adjunto tablero en el link
+
+https://ideaboardz.com/for/Sprint%201/4925362
