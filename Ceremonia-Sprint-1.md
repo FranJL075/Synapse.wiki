@@ -55,7 +55,7 @@ Se explica las dudas sobre como encarar el proyecto. Y afrontar lo del front.
 
 -Jueves 4/5/2023
 
-En la reunion de meet Giselle nos explico los comandos a utilizar para trabajar desde el visual code, iniciando en el repositorio el develop. Se toma la decision de dejar fuera del proyecto a una integrante por no colaborar ni entrar a ningun meet desde que empezo el proyecto.
+En la reunion de meet Giselle nos explico los comandos a utilizar para trabajar desde el visual code, iniciando en el repositorio el develop. Se toma la decision de dejar fuera del proyecto a Daniela Schejtman por no colaborar ni entrar a ningun meet desde que empezo el proyecto.
 
 -Viernes 5/5/2023 Cierre de Sprint1
 
