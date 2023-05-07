@@ -68,6 +68,7 @@ Una parte del grupo se reunio por meet para seguir viendo los puntos que estabam
 -Domingo 7/8/2023
 
 Realizamos un meet algunos miembros del grupo para terminar algunas cosas de angular y seguir despejando dudas. Actualizamos comandos de git para el develop y feature.
+Se genero documentación de git para el equipo: https://gisellechaumontmohr.notion.site/GUIA-GIT-725605fd352b4813bf480f0002fffd37. 
 
 
 
