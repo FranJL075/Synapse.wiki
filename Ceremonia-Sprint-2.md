@@ -34,5 +34,13 @@ Meet subgrupo Cintia Osorio Duarte Jonatan Acuña
 Surgen problemas en la subida de archivos en el repositorio en la rama de Cintia Osorio Duarte, junto a Jonatan Acuña son solucionados subiendo en forma exitosa los archivos. 
 Se acuerda que dos miembros deben actualizar  el IIEEE830.
 
+Viernes 19 de Mayo de 2023
+
+Se actualizaron Formulario IIEEE830 asignado subgrupo Isaias Ramos , Francisco Junco.
+
+Sabado 20 de Mayo de 2023
+
+Se programa meet cierre de Sprint 2 domingo a las 17 hs.
+
 
 ## Retrospective meeting
