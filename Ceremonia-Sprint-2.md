@@ -32,7 +32,7 @@ Miercoles 17 de mayo de 2023 22 hs
 Meet subgrupo Cintia Osorio Duarte Jonatan Acuña
 
 Surgen problemas en la subida de archivos en el repositorio en la rama de Cintia Osorio Duarte, junto a Jonatan Acuña son solucionados subiendo en forma exitosa los archivos. 
-Se acuerda que dos miembros deben actualizar  el IIEEE830.
+Se acuerda que dos miembros deben actualizar  el IIEEE830 Isaias Ramos y Francisco Junco..
 
 Viernes 19 de Mayo de 2023
 
@@ -42,5 +42,13 @@ Sabado 20 de Mayo de 2023
 
 Se programa meet cierre de Sprint 2 domingo a las 17 hs.
 
+Domingo 21 de Mayo de 2023
+Asistieron Isaias Ramos, Jonatan Acuña, Emilio Vera,Francisco Junco,Cintia Osorio Duarte 
+
+Se realizo el meet de cierre de Sprint, se trabajo sobre los errores surgidos en el repositorio, se explico la forma correcta de subir los archivos para no producir errores, el equipo backend Aisha y Jonatan cumplieron su meta. Giselle completo en forma offline lo que la faltaba del proyecto como tambien mostrar los invenientes surgidos para poder solucionarlos y enriquecernos como grupo.
+
 
 ## Retrospective meeting
+
+En el siguiente link se resume lo ocurrido en este sprint.
+https://ideaboardz.com/for/Sprint%202/4940800
