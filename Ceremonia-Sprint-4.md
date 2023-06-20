@@ -14,4 +14,8 @@ Se sacan dudas sobre los terminos angular que se usan.
 13 de junio 
 Un integrante del grupo abandona, el mismo no tenemos contacto con el para saber el motivo.
 Se recuerdan las cosas que faltan hacer. 
+
+15 de junio 
+
+Se realiza un meet entre Cintia Osorio Duarte, Francisco e Isaias, notamos que estamos trabados en las mismas areas , seguimos leyendo material para entender mejor y viendo videos, Cintia Osorio Duarte avisa que tiene la computadora con problemas tecnicos.
 ## Retrospective meeting
