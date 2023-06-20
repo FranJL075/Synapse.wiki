@@ -92,10 +92,11 @@ Se aclara que hay que ponerse al dia, que falta mucho por mejorar.
 Se toma la decision de hacer meet para completar el sprint de acuerdo a la disponibilidad horaria de cada uno.
 Se sugiere que ante cualquier inquietud se debera comunicar al grupo.
 
+
+## Dailies
 3 de junio de 2023
 
-Se hace un meet corto para consultar como va cada integrante de front. Se sugiere comunicarse por whatsap ante cualquier evento de ultimo momento
-## Dailies
+Se hace un meet corto para consultar como va cada integrante de front. Se sugiere comunicarse por whatsap ante cualquier evento de ultimo momento.
 
 
 ## Retrospective meeting
