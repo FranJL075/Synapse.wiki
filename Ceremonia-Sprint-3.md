@@ -80,11 +80,11 @@ Font-color : #eefb03(cuando este resalte el texto)
 font-color : #ffffff (cuando este sin sombrear)
 Font-family : Monserrat Classic
 
-
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## Dailies
 
 El miercoles 31/5 horario a confirmar se programa otra reunion para continuar con lo faltante.
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
 2 de junio de 2023
 
 Se realiza un meet para reorganizar el grupo front, reasignar tareas recordar lo que falta del sprint.
@@ -93,10 +93,13 @@ Se toma la decision de hacer meet para completar el sprint de acuerdo a la dispo
 Se sugiere que ante cualquier inquietud se debera comunicar al grupo.
 
 
-## Dailies
+
 3 de junio de 2023
 
 Se hace un meet corto para consultar como va cada integrante de front. Se sugiere comunicarse por whatsap ante cualquier evento de ultimo momento.
+
+4 de Junio de 2023 
+Se sugiere en el meet seguir repasando los contenidos que faltan, se decide subir el login.Varios integrantes del grupo tienen problemas para concluir el sprint debido a fallas tecnicas u otros problemas.
 
 
 ## Retrospective meeting
